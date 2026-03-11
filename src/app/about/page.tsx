@@ -66,7 +66,7 @@ export default function AboutPage() {
               name: "Rajesh Kumar",
               handle: "@food_blogger",
               testimonial: "The best restaurant in Bhubaneswar! Every dish is a masterpiece. The tandoori chicken is absolutely incredible.",
-              imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-outdoors-portrait_158595-3552.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-outdoors-portrait_158595-3552.jpg?_wi=2",
               imageAlt: "professional headshot man smiling confident",
             },
             {
@@ -74,7 +74,7 @@ export default function AboutPage() {
               name: "Priya Sharma",
               handle: "@home_baker",
               testimonial: "Amazing ambiance and authentic flavors. The service was impeccable. Highly recommend for celebrations!",
-              imageSrc: "http://img.b2bpic.net/free-photo/wonderful-brown-haired-girl-white-shirt-spending-time-home-portrait-lovable-curly-female-model-posing-light-wall-with-pleasure_197531-22013.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/wonderful-brown-haired-girl-white-shirt-spending-time-home-portrait-lovable-curly-female-model-posing-light-wall-with-pleasure_197531-22013.jpg?_wi=2",
               imageAlt: "woman portrait smiling professional headshot",
             },
             {
@@ -82,7 +82,7 @@ export default function AboutPage() {
               name: "Amit Patel",
               handle: "@travel_bug",
               testimonial: "This place has won my heart. The biryani is perfectly cooked and the hospitality is top-notch.",
-              imageSrc: "http://img.b2bpic.net/free-photo/handsome-gay-official-suit-looking-camera-front-view-bearded-caucasian-man-smiling-camera-getting-dressed-wedding-ceremony-with-lover-lgbt-love-marriage-concept_74855-22937.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/handsome-gay-official-suit-looking-camera-front-view-bearded-caucasian-man-smiling-camera-getting-dressed-wedding-ceremony-with-lover-lgbt-love-marriage-concept_74855-22937.jpg?_wi=2",
               imageAlt: "man headshot portrait business professional",
             },
             {
@@ -90,7 +90,7 @@ export default function AboutPage() {
               name: "Sneha Mishra",
               handle: "@foodie_tales",
               testimonial: "Fresh ingredients, authentic recipes, friendly staff. Everything was perfect from start to finish.",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-businesswoman-indoors_23-2148824829.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-businesswoman-indoors_23-2148824829.jpg?_wi=2",
               imageAlt: "woman professional portrait headshot",
             },
             {
@@ -98,7 +98,7 @@ export default function AboutPage() {
               name: "Vikram Singh",
               handle: "@chef_reviews",
               testimonial: "Outstanding culinary skills demonstrated in every plate. A true gem in Bhubaneswar's restaurant scene.",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-old-person-portrait_23-2149254432.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-old-person-portrait_23-2149254432.jpg?_wi=2",
               imageAlt: "man portrait professional confident smile",
             },
             {
@@ -106,7 +106,7 @@ export default function AboutPage() {
               name: "Anjali Gupta",
               handle: "@lifestyle_blogger",
               testimonial: "The perfect blend of taste and aesthetics. Their desserts are divine. Will definitely come back!",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-female-staff-airport-terminal_107420-85049.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-female-staff-airport-terminal_107420-85049.jpg?_wi=2",
               imageAlt: "woman headshot portrait professional",
             },
           ]}
